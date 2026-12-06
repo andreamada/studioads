@@ -1,72 +1,113 @@
 {
   "$schema": "https://mintlify.com/docs.json",
   "theme": "mint",
-  "name": "Mintlify Starter Kit",
+  "name": "StudioAds Help Center",
+  "description": "How to build websites with Lab, run Meta and Google ads with an AI agent, and turn visitors into customers with StudioAds.",
   "colors": {
-    "primary": "#16A34A",
-    "light": "#07C983",
-    "dark": "#15803D"
+    "primary": "#5546FF",
+    "light": "#7B6DFF",
+    "dark": "#5546FF"
   },
   "favicon": "/favicon.svg",
-  "navigation": {
-    "pages": [
-      {
-        "group": "Getting Started",
-        "pages": [
-          "index",
-          "quickstart"
-        ]
-      }
-    ],
-    "global": {
-      "anchors": [
-        {
-          "anchor": "Documentation",
-          "href": "https://mintlify.com/docs",
-          "icon": "book-open-cover"
-        },
-        {
-          "anchor": "Blog",
-          "href": "https://mintlify.com/blog",
-          "icon": "newspaper"
-        }
-      ]
-    }
-  },
   "logo": {
     "light": "/logo/light.svg",
-    "dark": "/logo/dark.svg"
+    "dark": "/logo/dark.svg",
+    "href": "https://studioads.io"
+  },
+  "navigation": {
+    "groups": [
+      {
+        "group": "Get started",
+        "pages": ["index", "quickstart", "getting-started/workspace-tour"]
+      },
+      {
+        "group": "Account",
+        "pages": [
+          "account/sign-up-and-sign-in",
+          "account/brand-profile",
+          "account/plans-and-credits",
+          "account/credits",
+          "account/billing-and-invoices",
+          "account/settings",
+          "account/referrals",
+          "account/privacy-and-account-deletion"
+        ]
+      },
+      {
+        "group": "Websites with Lab",
+        "pages": [
+          "lab/overview",
+          "lab/import",
+          "lab/workspace",
+          "lab/projects-and-folders",
+          "lab/publish",
+          "lab/custom-domain",
+          "lab/seo-check",
+          "lab/tracking"
+        ]
+      },
+      {
+        "group": "Ads",
+        "pages": [
+          "ads/overview",
+          "ads/connect-accounts",
+          "ads/ads-projects",
+          "ads/approvals",
+          "ads/safety-limits",
+          "ads/autopilot",
+          "ads/monthly-budget",
+          "ads/alerts",
+          "ads/rules",
+          "ads/dashboard",
+          "ads/customer-lists",
+          "ads/promote-posts",
+          "ads/landing-pages"
+        ]
+      },
+      {
+        "group": "Contacts",
+        "pages": ["contacts/overview", "contacts/embed-forms", "contacts/speed-to-lead"]
+      },
+      {
+        "group": "Media",
+        "pages": ["media/library-and-ai-creative"]
+      },
+      {
+        "group": "Insights",
+        "pages": ["insights/seo", "insights/geo", "insights/site-audit", "insights/automations"]
+      },
+      {
+        "group": "Help",
+        "pages": ["help/support", "help/faq"]
+      }
+    ]
   },
   "navbar": {
     "links": [
       {
-        "label": "Support",
-        "href": "mailto:support@mintlify.com"
+        "label": "Contact us",
+        "href": "https://studioads.io/contact"
       }
     ],
     "primary": {
       "type": "button",
-      "label": "Dashboard",
-      "href": "https://app.mintlify.com"
+      "label": "Open StudioAds",
+      "href": "https://studioads.io/login"
     }
   },
   "contextual": {
-    "options": [
-      "copy",
-      "view",
-      "chatgpt",
-      "claude",
-      "perplexity",
-      "mcp",
-      "cursor",
-      "vscode"
-    ]
+    "options": ["copy", "view", "chatgpt", "claude", "perplexity"]
   },
   "footer": {
-    "socials": {
-      "x": "https://x.com/mintlify",
-      "github": "https://github.com/mintlify",
-      "linkedin": "https://linkedin.com/company/mintlify"
-    }
+    "links": [
+      {
+        "header": "StudioAds",
+        "items": [
+          { "label": "Website", "href": "https://studioads.io" },
+          { "label": "Pricing", "href": "https://studioads.io/pricing" },
+          { "label": "Contact", "href": "https://studioads.io/contact" }
+        ]
+      }
+    ]
   }
 }

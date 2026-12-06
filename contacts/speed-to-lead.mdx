@@ -1,0 +1,40 @@
+---
+title: "Speed to lead"
+description: "Reply to new contacts automatically, get reminders, follow up and ask for reviews."
+---
+
+The faster you answer, the more contacts become customers. **Contacts → Speed to lead** automates the first steps. It's included in paid plans.
+
+## Automatic reply
+
+Turn on **Send an automatic reply to new contacts** and write the **Subject** (up to 150 characters) and message (up to 2,000 characters). You can use these placeholders:
+
+- `{name}`: the contact's name
+- `{brand}`: your brand name
+
+Each address gets at most one automatic reply per brand per day.
+
+## Reminder
+
+**Remind me when a new contact has no reply after**: 1, 2, 4, 8 or 24 hours (default 4), or **Off**. We email you if a contact is still **New** after that time.
+
+## Follow-up email
+
+Send a second email to contacts still marked **New** after 1, 2, 3, 5 or 7 days (default 3).
+
+## Ask customers for a review
+
+Email contacts marked **Won** after 1, 3, 7 or 14 days, asking for a review. Add your **Link to your reviews** (for example your Google reviews page) and include `{review_link}` in the message.
+
+## Send new contacts to another tool
+
+Send each new contact to your CRM or automation tool (such as Zapier or Make) with a webhook:
+
+1. Paste the tool's **Webhook address** (it must start with `https://`).
+2. Click **Save and send a test**.
+
+Each request is signed with your **Signing secret** in the `X-Signature` header (HMAC-SHA256), so your tool can check it really comes from StudioAds.
+
+## See what's running
+
+**Settings → Automations → Lead follow-up** shows which of these are on, with a link back here.

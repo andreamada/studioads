@@ -1,0 +1,30 @@
+---
+title: "Use your own domain"
+description: "Publish your Lab site on a domain you own, such as www.yourbusiness.com."
+---
+
+Custom domains are included in paid plans. You need a domain you already own, and access to its DNS settings at your domain provider (for example GoDaddy, Namecheap, OVHcloud or Cloudflare).
+
+<Steps>
+  <Step title="Enter your domain">
+    In your Lab project, click **Publish**, choose the custom domain option and type your domain, for example `www.yourbusiness.com`.
+  </Step>
+  <Step title="Add the DNS records">
+    StudioAds shows the exact records to add. At your domain provider, add:
+
+    | Type | Name | Value |
+    |---|---|---|
+    | `CNAME` | `www` | the address shown in StudioAds |
+    | `A` | `@` (the bare domain) | the IP address shown in StudioAds |
+    | `TXT` | `_krikkit-lab` | the verification value shown in StudioAds, starting with `krikkit=` |
+
+    Copy the values from the publish window: they're unique to your site.
+  </Step>
+  <Step title="Verify">
+    Back in StudioAds, click **Verify DNS**. When it says **Domain verified.**, click **Publish**.
+  </Step>
+</Steps>
+
+<Tip>
+  DNS changes can take from a few minutes to a few hours to spread. If verification fails, wait a little and click **Verify DNS** again. The message under the button says which record is still missing or wrong.
+</Tip>

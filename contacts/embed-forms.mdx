@@ -1,0 +1,58 @@
+---
+title: "Forms for other websites"
+description: "Add a contact form to any website with one line of code. Submissions arrive in Contacts."
+---
+
+Use this when your website isn't built with Lab, for example WordPress, Wix, Squarespace, Shopify or a custom site.
+
+<Steps>
+  <Step title="Create the form">
+    Go to **Contacts → Forms for other websites** and click **Create your first form** (or **New form**).
+  </Step>
+  <Step title="Set it up">
+    | Field | What to enter |
+    |---|---|
+    | **Internal name** | Only you see it (up to 80 characters). |
+    | **Websites allowed to use it** | The domains where the form will appear, up to 10. Subdomains are included. Submissions from any other website are refused. |
+    | **Fields** | Name, Email, Phone, Message. |
+    | **Required to send** | Email, Phone, or Email or phone. |
+    | **Extra question (optional)** | One more question (up to 120 characters). |
+    | **Title shown above the form** | Default "Get in touch". |
+    | **Button** | Default "Send". |
+    | **Colour** | The button color. |
+    | **Thank-you message** | Shown after sending (up to 300 characters). |
+    | **Consent checkbox text** | Your consent wording (up to 300 characters). |
+    | **Consent box must be ticked to send** | On by default. |
+    | **Language** | For the built-in texts. |
+
+    Under **Labels and tracking** you can rename each field's label and add a **Google Ads conversion** (format `AW-123456789/AbCdEfGh`). If your site already has a Meta pixel, each submission is sent as a Lead event automatically.
+
+    The **Preview** shows the form as you change it. Click **Save form**.
+  </Step>
+  <Step title="Paste one line of code">
+    Under **Install on your website**, click **Copy code** and paste it into your page's HTML where the form should appear. It looks like this:
+
+    ```html
+    <script src="https://studioads.io/embed/form.js" data-krikkit-form="your-form-id" async></script>
+    ```
+
+    Always copy your own code from StudioAds: it contains your form's ID. The form adapts to your page's font and width.
+  </Step>
+  <Step title="Contacts arrive in StudioAds">
+    Every submission appears in [Contacts](/contacts/overview).
+  </Step>
+</Steps>
+
+## Manage your forms
+
+Each form shows whether it's **Live** or **Paused** and how many contacts it has brought. Use **Edit**, **Pause** / **Turn on** or delete it. Deleting a form makes it disappear from the websites using it; contacts already received are kept.
+
+The number of forms you can create depends on your plan (up to 20 per brand).
+
+## Troubleshooting
+
+| Problem | Fix |
+|---|---|
+| "This form cannot be used on this website." | Add the website's domain to **Websites allowed to use it** and save. |
+| The form doesn't appear | Check the form is **Live** and your plan is active, and that the code was pasted into the page's HTML (not as text). |
+| Test submissions don't arrive | Wait a few seconds before sending: very fast submissions are treated as spam. Repeated tests from the same connection are also limited. |
