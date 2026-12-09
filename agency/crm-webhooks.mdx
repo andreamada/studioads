@@ -1,0 +1,45 @@
+---
+title: "CRM and webhooks"
+description: "Send every new or updated contact to your CRM, Zapier or Make, with the brand and the campaign it came from."
+---
+
+StudioAds can send each new or updated contact to a webhook address: your CRM, Zapier, Make or your own server. Each contact arrives with its brand and the campaign it came from. This depends on your plan (see the [pricing page](https://studioads.io/pricing)).
+
+## Add a webhook
+
+<Steps>
+  <Step title="Get an address">
+    - **Zapier**: create a Zap with the trigger "Webhooks by Zapier → Catch Hook" and copy its URL.
+    - **Make**: add a "Webhooks → Custom webhook" module and copy its address.
+  </Step>
+  <Step title="Add it in StudioAds">
+    Go to **Settings → CRM and webhooks**, click **Add webhook** and paste the **Webhook address**. It must start with `https://`.
+  </Step>
+  <Step title="Choose what to send">
+    Under **Send when**, pick **New contact**, **Contact updated** or both. Under **Brands**, tick the brands to send. With none ticked, every brand is sent, including new ones.
+  </Step>
+  <Step title="Test it">
+    Click **Save**, then **Send a test**, so Zapier or Make learns the fields.
+  </Step>
+</Steps>
+
+**Contact updated** is sent when the name, email, phone, status, notes or won value changes.
+
+You can add up to 10 webhooks.
+
+## Deliveries
+
+**Recent deliveries** lists what was sent, with its status. A failed delivery is retried automatically for about 15 hours. Click **Retry** to send it again now. Deliveries are kept 30 days.
+
+Click **Pause** to stop sending to a webhook for a while, and **Resume** to start again.
+
+## Your own server
+
+StudioAds sends a `POST` with a JSON body and these headers:
+
+- `X-StudioAds-Event`
+- `X-StudioAds-Delivery`
+- `X-StudioAds-Timestamp`
+- `X-StudioAds-Signature`: `sha256=` followed by the HMAC-SHA256 of `timestamp.body`, keyed with the webhook's signing secret.
+
+Answer with a 2xx status. Click **Show** next to **Signing secret** to see the secret. **New secret** replaces it, and the old one stops working right away.

@@ -16,9 +16,11 @@ Custom domains are included in paid plans. You need a domain you already own, an
     |---|---|---|
     | `CNAME` | `www` | the address shown in StudioAds |
     | `A` | `@` (the bare domain) | the IP address shown in StudioAds |
-    | `TXT` | `_krikkit-lab` | the verification value shown in StudioAds, starting with `krikkit=` |
+    | `TXT` | `_studioads` | the verification value shown in StudioAds, starting with `studioads=` |
 
     Copy the values from the publish window: they're unique to your site.
+
+    If you connected your domain before, its older `_krikkit-lab` TXT record still works: you don't need to change it.
   </Step>
   <Step title="Verify">
     Back in StudioAds, click **Verify DNS**. When it says **Domain verified.**, click **Publish**.

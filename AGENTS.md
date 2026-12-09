@@ -37,7 +37,7 @@ UI labels are quoted exactly as the app shows them, in **bold**: click **Publish
   https://studioads.io/pricing. Fixed limits built into the product (file sizes, character
   limits, safety limits) can be stated.
 - Lab has no undo or version history: do not describe one.
-- There is no team/multi-user feature and no per-user language switch.
+- Team members exist (roles Manager, Specialist, Viewer; see `agency/team.mdx`). There is no client portal and no per-user language switch.
 
 ## Branding
 

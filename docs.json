@@ -77,6 +77,10 @@
         "pages": ["insights/seo", "insights/geo", "insights/site-audit", "insights/automations"]
       },
       {
+        "group": "Agencies",
+        "pages": ["agency/clients", "agency/team", "agency/white-label", "agency/crm-webhooks"]
+      },
+      {
         "group": "Help",
         "pages": ["help/support", "help/faq"]
       }

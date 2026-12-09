@@ -1,0 +1,61 @@
+---
+title: "White-label reports and email"
+description: "Put your agency's name, logo and color on client reports, serve them from your own domain, and send report emails from your own address."
+---
+
+Client reports and report emails can carry your agency's brand instead of StudioAds. Everything is set up in **Settings → White label**, in the **Agency** group. These options depend on your plan (see the [pricing page](https://studioads.io/pricing)).
+
+## Agency details
+
+Under **Agency details**, fill in:
+
+- **Agency name**, shown on client reports and report emails.
+- **Website**.
+- **Color**, used on the report.
+- **Logo**: click **Upload logo**, then **Save**.
+
+Click **Save**. Your shared client reports now show your agency instead of StudioAds.
+
+## Report domain
+
+Client report links can use your own domain, for example `reports.youragency.com/r/…`.
+
+<Steps>
+  <Step title="Enter the domain">
+    Under **Report domain**, type the subdomain you want to use, for example `reports.youragency.com`, and click **Save**.
+  </Step>
+  <Step title="Add the DNS records">
+    At your domain provider, add the CNAME (or the A record) and the TXT record shown on the page.
+  </Step>
+  <Step title="Verify">
+    Click **Verify**. Once the domain shows **Verified**, client report links use it. Until then it shows **Waiting for DNS**.
+  </Step>
+</Steps>
+
+<Tip>
+  DNS changes can take a while to spread. If verification fails, wait and click **Verify** again.
+</Tip>
+
+## Email sender
+
+Under **Email sender**, choose the address your client emails come from:
+
+- **Address**: the part before the @, and the **Domain**.
+- **Sender name**: your agency name, for example.
+- **Replies go to**: where replies should arrive.
+
+Click **Save**. At your domain provider, add the TXT record shown on the page. It signs the emails for your domain. Then click **Verify**.
+
+Once verified, client report emails, automatic replies to contacts and follow-ups to leads come from your address. Until then they come from StudioAds with your name, and replies still reach you.
+
+After verification, click **Send a test email** to check how it looks.
+
+## Send reports to your clients
+
+1. Go to **Reports** and open the brand.
+2. Under **Client report**, click **Create the link**.
+3. Under **Email it to your client**, add your client's email addresses.
+
+Your client gets the headline numbers and a button to the full report, weekly or monthly depending on your plan. Replies come to you. Click **Stop sharing** to end access: the link stops working at once.
+
+Depending on your plan, each client report email can start with a short AI summary: what happened, what changed and what's next. It uses about 1 Lab credit per email.
