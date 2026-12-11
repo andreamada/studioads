@@ -20,7 +20,8 @@ Use this when your website isn't built with Lab, for example WordPress, Wix, Squ
     | **Title shown above the form** | Default "Get in touch". |
     | **Button** | Default "Send". |
     | **Colour** | The button color. |
-    | **Thank-you message** | Shown after sending (up to 300 characters). |
+    | **Thank-you page (recommended for ads)** | A page of your website (on one of the allowed websites) where visitors go after their contact is saved. Your ad conversions count there. |
+    | **Thank-you message** | Shown after sending when there is no thank-you page (up to 300 characters). |
     | **Consent checkbox text** | Your consent wording (up to 300 characters). |
     | **Consent box must be ticked to send** | On by default. |
     | **Language** | For the built-in texts. |
@@ -37,6 +38,15 @@ Use this when your website isn't built with Lab, for example WordPress, Wix, Squ
     ```
 
     Always copy your own code from StudioAds: it contains your form's ID. Code you pasted earlier, with `data-krikkit-form`, keeps working. The form adapts to your page's font and width.
+  </Step>
+  <Step title="Paste the second line on your thank-you page">
+    If you set a thank-you page, the form card shows a second line under **On your thank-you page**. Paste it on that page, which also needs your Google tag and Meta pixel:
+
+    ```html
+    <script src="https://studioads.io/embed/form.js" data-studioads-thanks="your-form-id" async></script>
+    ```
+
+    The Google Ads conversion and the Meta Lead event then fire on the thank-you page, once per contact, and only after the contact is saved. Opening the page directly or reloading it counts nothing. Without a thank-you page, they fire on the form's page right after the contact is saved.
   </Step>
   <Step title="Contacts arrive in StudioAds">
     Every submission appears in [Contacts](/contacts/overview).
@@ -55,4 +65,6 @@ The number of forms you can create depends on your plan (up to 20 per brand).
 |---|---|
 | "This form cannot be used on this website." | Add the website's domain to **Websites allowed to use it** and save. |
 | The form doesn't appear | Check the form is **Live** and your plan is active, and that the code was pasted into the page's HTML (not as text). |
+| "The thank-you page must be on one of the form's websites" | Use a page on a website listed in **Websites allowed to use it**, ideally the same address as the form's page (`www.` included or not, the same way). |
+| Conversions don't count on the thank-you page | Check the second line is on the thank-you page, with your Google tag and Meta pixel, and that visitors reach it from the form (not by typing the address). |
 | Test submissions don't arrive | Wait a few seconds before sending: very fast submissions are treated as spam. Repeated tests from the same connection are also limited. |
