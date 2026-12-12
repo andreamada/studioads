@@ -19,16 +19,30 @@ Use this when your website isn't built with Lab, for example WordPress, Wix, Squ
     | **Extra question (optional)** | One more question (up to 120 characters). |
     | **Title shown above the form** | Default "Get in touch". |
     | **Button** | Default "Send". |
-    | **Colour** | The button color. |
-    | **Thank-you page (recommended for ads)** | A page of your website (on one of the allowed websites) where visitors go after their contact is saved. Your ad conversions count there. |
+    | **Thank-you page (required for ads)** | A page of your website (on one of the allowed websites) where visitors go after their contact is saved. Your ad conversions count there, and only there. Required when you add a Google Ads conversion. |
     | **Thank-you message** | Shown after sending when there is no thank-you page (up to 300 characters). |
     | **Consent checkbox text** | Your consent wording (up to 300 characters). |
     | **Consent box must be ticked to send** | On by default. |
     | **Language** | For the built-in texts. |
 
-    Under **Labels and tracking** you can rename each field's label and add a **Google Ads conversion** (format `AW-123456789/AbCdEfGh`). If your site already has a Meta pixel, each submission is sent as a Lead event automatically.
+    Under **Design** you choose how the form looks:
 
-    The **Preview** shows the form as you change it. Click **Save form**.
+    | Setting | Choices |
+    |---|---|
+    | **Start from** | Light, Dark, Soft or Minimal: sets the colours, field style and corners in one click. Then change anything. |
+    | **Font** | Same as the website, the device's font, or one of 14 fonts (Inter, Roboto, Montserrat, Playfair Display…). These fonts load from Bunny Fonts, a privacy-friendly Google Fonts mirror: no cookies, no visitor data kept. |
+    | **Text size** | Small, Medium or Large. |
+    | **Field style** | Outlined, Filled or Underlined. |
+    | **Corners** | Square, Slightly rounded, Rounded, Very rounded or Pill. |
+    | **Field labels** | Above the fields, or inside them (as placeholder text). |
+    | **Width** | Narrow, Medium, Wide or Full width. |
+    | **Alignment** | Left or Centred. |
+    | **Button width** | Fits the text, or Full width. |
+    | **Colours** | Button, button text (automatic: readable on the button colour), text, background (none: your page shows through), field background, field border. |
+
+    Under **Labels, custom CSS and tracking** you can rename each field's label, add **Custom CSS** (it applies inside the form only: style its parts with `[part=form]`, `[part=title]`, `[part=label]`, `[part=field]`, `[part=consent]`, `[part=button]`, `[part=message]` or `[part=error]`; `@import` is not allowed) and add a **Google Ads conversion** (format `AW-123456789/AbCdEfGh`). If your site already has a Meta pixel, each submission is sent as a Lead event automatically. Both count on the thank-you page only.
+
+    The **Preview** is the real form, updated as you change it: you can try it, nothing is sent. Click **Save form**.
   </Step>
   <Step title="Paste one line of code">
     Under **Install on your website**, click **Copy code** and paste it into your page's HTML where the form should appear. It looks like this:
@@ -37,7 +51,7 @@ Use this when your website isn't built with Lab, for example WordPress, Wix, Squ
     <script src="https://studioads.io/embed/form.js" data-studioads-form="your-form-id" async></script>
     ```
 
-    Always copy your own code from StudioAds: it contains your form's ID. Code you pasted earlier, with `data-krikkit-form`, keeps working. The form adapts to your page's font and width.
+    Always copy your own code from StudioAds: it contains your form's ID. Code you pasted earlier, with `data-krikkit-form`, keeps working. The form fits the width of the space you put it in, up to the width you chose; with the font **Same as the website**, it uses your page's font.
   </Step>
   <Step title="Paste the second line on your thank-you page">
     If you set a thank-you page, the form card shows a second line under **On your thank-you page**. Paste it on that page, which also needs your Google tag and Meta pixel:
@@ -46,7 +60,7 @@ Use this when your website isn't built with Lab, for example WordPress, Wix, Squ
     <script src="https://studioads.io/embed/form.js" data-studioads-thanks="your-form-id" async></script>
     ```
 
-    The Google Ads conversion and the Meta Lead event then fire on the thank-you page, once per contact, and only after the contact is saved. Opening the page directly or reloading it counts nothing. Without a thank-you page, they fire on the form's page right after the contact is saved.
+    The Google Ads conversion and the Meta Lead event then fire on the thank-you page, once per contact, and only after the contact is saved. Opening the page directly or reloading it counts nothing. Without a thank-you page, they don't fire at all: a conversion on the form's page could count every visitor as a lead and mislead automated bidding.
   </Step>
   <Step title="Contacts arrive in StudioAds">
     Every submission appears in [Contacts](/contacts/overview).
